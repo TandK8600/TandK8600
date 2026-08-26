@@ -1,16 +1,27 @@
 ## Hi there 👋
 
-<!--
-**TandK8600/TandK8600** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Hinkid.
 
-Here are some ideas to get you started:
+Independent developer building small, focused web tools — one product, one purpose, no bloat.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I design SEO-driven single-purpose web tools around specific long-tail use cases, monetized with one-time credit packs instead of subscriptions.
+
+## 🚀 Projects
+
+- [EditAImg](https://editaimg.com/) — AI-powered photo editing tool for quick, one-off image touch-ups
+- [Add Person to Photo](https://add-person-to-photo.com/) — Add anyone into an existing photo with AI, in one click
+- [Photo Extender](https://photo-extender.com/) — Extend a photo's canvas with AI-generated fill, perfect for turning any image into the aspect ratio you need
+- [AI Object Remover](https://ai-object-remover.com/) — Erase unwanted people or objects from photos for free, no watermark
+- [Voidwear](https://voidwear.app/) — Generate ghost-mannequin product shots for ecommerce listings
+- [Song Lyrics Review](https://song-lyrics-review.com/) — AI-assisted lyric analysis and music review writing help
+- [Seailife](https://seailife.com/) — A discovery platform for new tech products and AI tools
+
+## 🛠️ How I work
+
+- Solo indie dev — from idea to launch, end to end
+- Focused on niche, single-purpose tools rather than all-in-one platforms
+- Growth through content + a curated external link network
+
+---
+
+⭐ Feel free to explore the projects above — happy to hear what you think.
