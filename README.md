@@ -11,7 +11,7 @@ I design SEO-driven single-purpose web tools around specific long-tail use cases
 - [EditAImg](https://editaimg.com/) — AI-powered photo editing tool for quick, one-off image touch-ups
 - [Add Person to Photo](https://add-person-to-photo.com/) — Add anyone into an existing photo with AI, in one click
 - [Photo Extender](https://photo-extender.com/) — Extend a photo's canvas with AI-generated fill, perfect for turning any image into the aspect ratio you need
-- [AI Object Remover](https://ai-object-remover.com/) — Erase unwanted people or objects from photos for free, no watermark
+- [Lustrei](https://lustrei.com/) — AI jewelry retouching for catalog cutouts, on-model photos, and styled social scenes
 - [Voidwear](https://voidwear.app/) — Generate ghost-mannequin product shots for ecommerce listings
 - [Song Lyrics Review](https://song-lyrics-review.com/) — AI-assisted lyric analysis and music review writing help
 - [Seailife](https://seailife.com/) — A discovery platform for new tech products and AI tools
