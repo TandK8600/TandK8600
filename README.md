@@ -8,7 +8,7 @@ I design SEO-driven single-purpose web tools around specific long-tail use cases
 
 ## 🚀 Projects
 
-- [Clipden](https://clipden.app/) — Turn long videos and livestreams into 9:16 vertical short clips with auto-reframe and dynamic captions
+- [Clipden](https://clipden.app/) — AI clipping tool that turns long videos and livestreams into 9:16 vertical short clips with auto-reframe and dynamic captions
 - [Wishmade](https://wishmade.app/) — AI creative suite for making and editing images and videos from a prompt or a photo
 - [EditAImg](https://editaimg.com/) — AI-powered photo editing tool for quick, one-off image touch-ups
 - [Add Person to Photo](https://add-person-to-photo.com/) — Add anyone into an existing photo with AI, in one click
